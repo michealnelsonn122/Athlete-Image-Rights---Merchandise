@@ -161,7 +161,6 @@
         )
     )
 )
-
 ;; Issue image rights license
 (define-public (issue-license 
     (licensee principal)
