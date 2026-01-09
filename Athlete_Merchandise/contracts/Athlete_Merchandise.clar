@@ -122,7 +122,6 @@
 )
 
 ;; Public functions
-
 ;; Register as an athlete
 (define-public (register-athlete (name (string-ascii 100)) (royalty-percentage uint))
     (begin
