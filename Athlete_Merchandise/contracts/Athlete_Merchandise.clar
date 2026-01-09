@@ -210,7 +210,6 @@
         )
     )
 )
-
 ;; Purchase license
 (define-public (purchase-license (license-id uint))
     (match (map-get? licenses license-id)
