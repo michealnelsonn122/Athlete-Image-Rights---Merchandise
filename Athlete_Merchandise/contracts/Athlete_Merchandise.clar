@@ -296,7 +296,6 @@
         err-not-found
     )
 )
-
 ;; Purchase merchandise
 (define-public (purchase-merchandise (merch-id uint) (quantity uint))
     (match (map-get? merchandise merch-id)
