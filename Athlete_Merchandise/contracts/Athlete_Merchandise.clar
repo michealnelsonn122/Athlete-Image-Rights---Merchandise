@@ -238,7 +238,6 @@
         err-not-found
     )
 )
-
 ;; Create merchandise item
 (define-public (create-merchandise
     (item-name (string-ascii 100))
