@@ -355,7 +355,6 @@
         err-not-found
     )
 )
-
 ;; Deactivate merchandise
 (define-public (deactivate-merchandise (merch-id uint))
     (match (map-get? merchandise merch-id)
