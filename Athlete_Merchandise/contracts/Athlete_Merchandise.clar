@@ -283,7 +283,6 @@
         )
     )
 )
-
 ;; Update merchandise inventory
 (define-public (update-inventory (merch-id uint) (new-inventory uint))
     (match (map-get? merchandise merch-id)
