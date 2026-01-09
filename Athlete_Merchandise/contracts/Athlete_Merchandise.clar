@@ -368,7 +368,6 @@
         err-not-found
     )
 )
-
 ;; Revoke license (athlete only)
 (define-public (revoke-license (license-id uint))
     (match (map-get? licenses license-id)
