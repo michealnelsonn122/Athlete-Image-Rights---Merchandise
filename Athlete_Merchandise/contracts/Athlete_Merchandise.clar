@@ -73,7 +73,6 @@
         timestamp: uint
     }
 )
-
 ;; Licensee tracking (principal -> list of license IDs they hold)
 (define-map licensee-licenses
     principal
