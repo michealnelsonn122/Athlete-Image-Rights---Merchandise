@@ -149,7 +149,6 @@
         )
     )
 )
-
 ;; Update royalty percentage
 (define-public (update-royalty (new-percentage uint))
     (begin
